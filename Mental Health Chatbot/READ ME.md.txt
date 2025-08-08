@@ -1,0 +1,26 @@
+# 🤖 Mental Health Support Chatbot
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+A compassionate AI chatbot providing mental health support with sentiment analysis and mood tracking.
+
+## ✨ Features
+
+- **AI-Powered Chat**: Natural conversations using Mistral API
+- **Sentiment Analysis**: Detects emotional tone in messages
+- **Mood Tracker**: Visual dashboard for tracking emotional trends
+- **Crisis Resources**: Quick access to mental health resources
+- **Privacy-Focused**: No data storage or tracking
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Python 3.8+
+- Mistral API key (free tier available)
+
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/mental-health-chatbot.git
+   cd mental-health-chatbot
